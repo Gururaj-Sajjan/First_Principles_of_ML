@@ -9,7 +9,7 @@ In this 4-week guided project, we strip away high-level black-box libraries to u
 ## 🎯 Project Overview
 * **Domain:** Theoretical Machine Learning
 * **Category:** Guided Project (4 Weeks | ~6 Hours/Week)
-* **Prerequisites:** None! Basic high-school math (slopes/derivatives, basic algebra) and curiosity are enough. A **Day 0 Starter Kit** is included to get you comfortable with Python, NumPy, and Matplotlib.
+* **Prerequisites:** None! Basic high-school math (slopes/derivatives, basic algebra) and curiosity are enough. A **Week 0 Starter Kit** is included to get you comfortable with Python, NumPy, and Matplotlib.
 
 ---
 
@@ -30,8 +30,10 @@ In this 4-week guided project, we strip away high-level black-box libraries to u
 ```text
 First_Principles_of_ML/
 ├── Week_0_Starter_Kit/
-│   └── Week_0_NumPy_Crash_Course.ipynb
-|   |__ Week_0_Python_Crash_Course.ipynb
+│   └── numpy-tutorial.ipynb
+|   |__ Python_intro.ipynb
+|   |__ matplotlib-tutorial.ipynb
+|   |__ README.md
 ├── Week_1_Linear_Regression/
 │   ├── README.md
 │   └── week1_linear_regression_starter.ipynb

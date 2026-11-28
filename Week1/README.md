@@ -1,6 +1,6 @@
 # 📈 Week 1: Linear Regression from Scratch
 
-Welcome to **Week 1** of **AI - ML MATH (WiDS 6.0)**! 
+Welcome to **Week 1** of **FIRST PRINCIPLES OF ML (WiDS 6.0)**! 
 
 This week, we transition from NumPy array operations to building our first Machine Learning algorithm completely from scratch—**without Scikit-Learn**. You will learn the statistical foundations of regression, derive the analytical and iterative solutions, and implement them in Python.
 
@@ -21,13 +21,17 @@ By the end of this week, you should be able to:
 Complete the readings and watch the lectures before diving into the coding notebook:
 
 ### 📖 Textbook Readings (*Sheldon M. Ross — Introduction to Probability and Statistics for Engineers and Scientists*)
+* **Section 5.5:** Normal Random Variables
 * **Section 9.1:** Introduction to Regression
 * **Section 9.2:** Least Squares Estimators of the Regression Parameters
 * **Section 9.3 *(Optional / Extra)*:** Distribution of the Estimators *(Read this only if you are already comfortable with Normal Distributions)*
 
 ### 🎥 Video Lectures
+* **Video:** [Normal Distribution](https://youtu.be/CjF_yQ2N638?si=A2DPeV485On7wt_w)
 * **Playlist:** [Linear Regression & Math Foundations Playlist](https://youtube.com/playlist?list=PLzMw_44KVqI9EYeGmNO-W9O1PgXReaanW&si=nzHEEKeLEC--rU3B)
-* **Required Viewing:** **Videos 1 to 8**
+* **Required Viewing:** **Videos 1 to 8 + 7 Tutorials**
+* **PlayList:** [Gradient Descent](https://youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi&si=aBo8uEGC0OCxUBXl)
+* **Required Viewing:** **Videos 1 to 4**
 
 ---
 
@@ -59,4 +63,4 @@ Complete the readings and watch the lectures before diving into the coding noteb
 - [ ] Passed all unit test assertions in `Week_01_Linear_Regression.ipynb`
 - [ ] Generated the **Regression Fit** and **MSE Loss Curve** plots
 - [ ] Pushed your completed notebook to your forked GitHub repository before our weekly mentor sync
-- [ ] Homework completed.
+- [ ] Homework should be Completed.
